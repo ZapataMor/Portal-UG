@@ -1,0 +1,8 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+@import "css/base.css";
+@import "css/background.css";
+@import "css/header.css";
+@import "css/grid.css";
+@import "css/card.css";
+@import "css/footer.css";

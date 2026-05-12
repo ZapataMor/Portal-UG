@@ -1,0 +1,13 @@
+.site-footer {
+    margin-top: 64px;
+    padding: 28px 0 8px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--txt-mute);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}

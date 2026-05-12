@@ -1,0 +1,81 @@
+.page__bg-image,
+.page__bg-overlay,
+.page__bg-grid {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+}
+
+.page__bg-image {
+    background: url("../../assets/fondo-campus-maicao.png") center center / cover no-repeat fixed;
+    z-index: -5;
+}
+
+.page__bg-overlay {
+    background:
+        radial-gradient(1000px 720px at 8% 0%, rgba(65, 30, 58, 0.68), transparent 62%),
+        radial-gradient(900px 720px at 100% 24%, rgba(23, 54, 79, 0.72), transparent 58%),
+        radial-gradient(900px 640px at 52% 112%, rgba(9, 216, 199, 0.28), transparent 62%),
+        linear-gradient(180deg, rgba(7, 17, 31, 0.82), rgba(7, 17, 31, 0.88) 58%, rgba(7, 17, 31, 0.94));
+    z-index: -4;
+}
+
+.page__bg-grid {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(ellipse at center, black 34%, transparent 82%);
+    opacity: 0.44;
+    z-index: -3;
+}
+
+.page__bg-grid::after {
+    content: "";
+    position: fixed;
+    inset: -50%;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.2' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='.55'/></svg>");
+    opacity: 0.055;
+    mix-blend-mode: overlay;
+}
+
+.page__blob {
+    position: fixed;
+    z-index: -2;
+    border-radius: 50%;
+    filter: blur(84px);
+    opacity: 0.38;
+    pointer-events: none;
+    animation: drift 28s ease-in-out infinite alternate;
+}
+
+.page__blob--plum {
+    width: 520px;
+    height: 520px;
+    left: -130px;
+    top: -90px;
+    background: var(--plum);
+}
+
+.page__blob--blue {
+    width: 520px;
+    height: 520px;
+    right: -120px;
+    top: 30%;
+    background: var(--ink-2);
+    animation-duration: 34s;
+}
+
+.page__blob--aqua {
+    width: 430px;
+    height: 430px;
+    left: 38%;
+    bottom: -190px;
+    background: rgba(9, 216, 199, 0.64);
+    animation-duration: 40s;
+}
+
+@keyframes drift {
+    from { transform: translate3d(0, 0, 0) scale(1); }
+    to { transform: translate3d(46px, 32px, 0) scale(1.08); }
+}
